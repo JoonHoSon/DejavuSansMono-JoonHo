@@ -14,7 +14,7 @@ tag = ital;
 customParameters = (
 {
 name = vendorID;
-value = PfEd;
+value = MS;
 },
 {
 name = panose;
@@ -448386,10 +448386,6 @@ key = postscriptFontName;
 value = "DejaVuSansMono-JoonHo";
 },
 {
-key = postscriptFullName;
-value = "DejaVu Sans Mono-JoonHo";
-},
-{
 key = postscriptFullNames;
 values = (
 {
@@ -448429,10 +448425,6 @@ properties = (
 {
 key = postscriptFontName;
 value = "DejaVuSansMono-Oblique-JoonHo";
-},
-{
-key = postscriptFullName;
-value = "DejaVu Sans Mono Oblique-JoonHo";
 },
 {
 key = postscriptFullNames;
@@ -448477,10 +448469,6 @@ key = postscriptFontName;
 value = "DejaVuSansMono-BoldOblique-JoonHo";
 },
 {
-key = postscriptFullName;
-value = "DejaVu Sans Mono Bold Oblique-JoonHo";
-},
-{
 key = postscriptFullNames;
 values = (
 {
@@ -448521,10 +448509,6 @@ properties = (
 {
 key = postscriptFontName;
 value = "DejaVuSansMono-Bold-JoonHo";
-},
-{
-key = postscriptFullName;
-value = "DejaVu Sans Mono Bold-JoonHo";
 },
 {
 key = postscriptFullNames;
