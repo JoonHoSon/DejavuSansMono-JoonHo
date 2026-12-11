@@ -448628,6 +448628,10 @@ value = "DejaVu fonts team";
 {
 key = manufacturerURL;
 value = "http://dejavu.sourceforge.net";
+},
+{
+key = postscriptFontName;
+value = "DejaVu Sans Mono-JoonHo";
 }
 );
 settings = {
