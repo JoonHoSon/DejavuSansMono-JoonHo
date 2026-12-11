@@ -448390,6 +448390,15 @@ key = postscriptFullName;
 value = "DejaVu Sans Mono-JoonHo";
 },
 {
+key = postscriptFullNames;
+values = (
+{
+language = ENG;
+value = "DejaVu Sans Mono-JoonHo";
+}
+);
+},
+{
 key = styleNames;
 values = (
 {
@@ -448424,6 +448433,15 @@ value = "DejaVuSansMono-Oblique-JoonHo";
 {
 key = postscriptFullName;
 value = "DejaVu Sans Mono Oblique-JoonHo";
+},
+{
+key = postscriptFullNames;
+values = (
+{
+language = ENG;
+value = "DejaVu Sans Mono Oblique-JoonHo";
+}
+);
 },
 {
 key = styleNames;
@@ -448463,6 +448481,15 @@ key = postscriptFullName;
 value = "DejaVu Sans Mono Bold Oblique-JoonHo";
 },
 {
+key = postscriptFullNames;
+values = (
+{
+language = ENG;
+value = "DejaVu Sans Mono Bold Oblique-JoonHo";
+}
+);
+},
+{
 key = styleNames;
 values = (
 {
@@ -448498,6 +448525,15 @@ value = "DejaVuSansMono-Bold-JoonHo";
 {
 key = postscriptFullName;
 value = "DejaVu Sans Mono Bold-JoonHo";
+},
+{
+key = postscriptFullNames;
+values = (
+{
+language = ENG;
+value = "DejaVu Sans Mono Bold-JoonHo";
+}
+);
 },
 {
 key = styleNames;
